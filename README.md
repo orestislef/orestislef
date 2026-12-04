@@ -79,8 +79,10 @@ val orestislef = Developer(
 
 | Package | Description | Version |
 |---------|-------------|---------|
+| [**circle_reveal**](https://pub.dev/packages/circle_reveal) | Open a page, dialog, sheet or menu in a circle that grows out of the widget you tapped, and shrinks back into it on close | ![v](https://img.shields.io/pub/v/circle_reveal?style=flat-square&color=0175C2&label=) |
+| [**flutter_osrm_navigation**](https://pub.dev/packages/flutter_osrm_navigation) | Turn-by-turn navigation for flutter_map on any OSRM or Valhalla server, with rerouting, voice prompts and a banner | ![v](https://img.shields.io/pub/v/flutter_osrm_navigation?style=flat-square&color=0175C2&label=) |
 | [**flutter_wireguard_tunnel**](https://pub.dev/packages/flutter_wireguard_tunnel) | WireGuard tunnel for Flutter on Android and iOS, split or full tunnel, keys made and kept on the device | ![v](https://img.shields.io/pub/v/flutter_wireguard_tunnel?style=flat-square&color=0175C2&label=) |
-| [**sip_helper**](https://pub.dev/packages/sip_helper) | Lightweight SIP/VoIP library for Dart, with SIP (UDP), RTP audio, G.711 A-law, native audio I/O | ![v](https://img.shields.io/pub/v/sip_helper?style=flat-square&color=0175C2&label=) |
+| [**sip_helper**](https://pub.dev/packages/sip_helper) | SIP/VoIP for Flutter: SIP over UDP, RTP, G.711, hold, transfer and DTMF, with native call audio on Android, iOS and Windows | ![v](https://img.shields.io/pub/v/sip_helper?style=flat-square&color=0175C2&label=) |
 | [**bring_app_to_foreground**](https://pub.dev/packages/bring_app_to_foreground) | Wake a Flutter app from background on Android for incoming VoIP/dispatch calls & alarms | ![v](https://img.shields.io/pub/v/bring_app_to_foreground?style=flat-square&color=0175C2&label=) |
 | [**iris_payment**](https://pub.dev/packages/iris_payment) | Greek IRIS payment QR generator with AFM (VAT/Tax ID) validation & styled QR codes | ![v](https://img.shields.io/pub/v/iris_payment?style=flat-square&color=0175C2&label=) |
 | [**flutter_map_tile_switcher**](https://pub.dev/packages/flutter_map_tile_switcher) | Switch map tile providers (OSM, Google, Satellite) with caching & auto dark mode | ![v](https://img.shields.io/pub/v/flutter_map_tile_switcher?style=flat-square&color=0175C2&label=) |
