@@ -12,13 +12,10 @@
 
 ### About Me
 
-```kotlin
-val orestislef = Developer(
-    location = "Thessaloniki, Greece",
-    focus = listOf("Mobile Development", "AI Solutions", "Backend Systems", "Voice AI & Telephony"),
-    languages = listOf("Dart", "Swift", "Kotlin", "Java", "PHP", "Python")
-)
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://orestislef.gr/card/?theme=dark">
+  <img src="https://orestislef.gr/card/?theme=light" alt="Thessaloniki, Greece. Mobile, AI, backend and voice. Live repo, package and language numbers." width="840">
+</picture>
 
 - Building **automated voice call flows** with real-time TTS/STT pipelines on **Asterisk** (e.g. an AI taxi-booking phone agent)
 - Passionate about **clean architecture** and **great UX**
