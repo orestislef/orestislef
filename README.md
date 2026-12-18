@@ -2,7 +2,7 @@
 
 **Software Developer from Greece** | Mobile & AI Solutions
 
-[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0175C2&width=520&height=32&lines=Flutter+and+Swift+apps;Voice+AI+on+Asterisk;Packages+on+pub.dev)](https://orestislef.gr)
+[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0175C2&width=520&height=32&lines=Flutter+apps;Packages+on+pub.dev;MCP+servers;Banking+backends;Voice+AI+on+Asterisk)](https://orestislef.gr)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-orestislef.gr-0071e3?style=flat-square&logo=safari&logoColor=white)](https://orestislef.gr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/orestislef/)
