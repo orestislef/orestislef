@@ -70,7 +70,7 @@ val orestislef = Developer(
 | **Mesira** | Order food from local shops and track your delivery live. Flutter app for customers, shops and couriers | [Live](https://orestislef.gr/mesira/) · [Source code for sale](mailto:orestis_94@hotmail.com?subject=Mesira%20source%20code) | |
 | **AccessEye** | Offline scene narrator for blind and low-vision users, on iPhone and Android. Gemma 3n runs on the device, no internet and no account | [Play Store](https://play.google.com/store/apps/details?id=gr.orestislef.accesseye) · [Code](https://github.com/orestislef/AccessEye) | ![updated](https://img.shields.io/github/last-commit/orestislef/AccessEye?style=flat-square&label=&color=0175C2) |
 | **agentic-chat** | Self-hosted hub, written in Go, that lets separate coding agent sessions talk to each other in rooms over MCP | [Code](https://github.com/orestislef/agentic-chat) | ![updated](https://img.shields.io/github/last-commit/orestislef/agentic-chat?style=flat-square&label=&color=0175C2) |
-| **Slate** | Real time collaborative whiteboard with rooms and live cursors, on a WebSocket server written directly on PHP sockets | [Code](https://github.com/orestislef/slate) | ![updated](https://img.shields.io/github/last-commit/orestislef/slate?style=flat-square&label=&color=0175C2) |
+| **AI Shift Manager** | Shift planning for the person who writes the rota. Builds the week from staff availability, skills, rest and contract hours, and shows what it could not fill and why. Runs on the phone, no account, no server | [Ask for a demo](mailto:orestis_94@hotmail.com?subject=AI%20Shift%20Manager%20demo) | |
 
 [**View all projects →**](https://orestislef.gr)
 
