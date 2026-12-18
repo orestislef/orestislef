@@ -1,8 +1,7 @@
-# Hey, I'm Orestis Lef
-
-**Software Developer from Greece** | Mobile & AI Solutions
-
-[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0175C2&width=520&height=32&lines=Flutter+apps;Packages+on+pub.dev;MCP+servers;Banking+backends;Voice+AI+on+Asterisk)](https://orestislef.gr)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://orestislef.gr/git/cards/hero.php?theme=dark">
+  <img src="https://orestislef.gr/git/cards/hero.php?theme=light" alt="Hey, I'm Orestis Lef. Software Developer from Greece, Mobile and AI Solutions.">
+</picture>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-orestislef.gr-0071e3?style=flat-square&logo=safari&logoColor=white)](https://orestislef.gr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/orestislef/)
@@ -13,47 +12,29 @@
 ### About Me
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://orestislef.gr/card/?theme=dark">
-  <img src="https://orestislef.gr/card/?theme=light" alt="Thessaloniki, Greece. Mobile, AI, backend and voice. Live repo, package and language numbers." width="840">
+  <source media="(prefers-color-scheme: dark)" srcset="https://orestislef.gr/git/cards/about.php?theme=dark">
+  <img src="https://orestislef.gr/git/cards/about.php?theme=light" alt="Thessaloniki, Greece. Mobile, AI, backend and voice. Live repo, package and language numbers.">
 </picture>
 
-- Building **automated voice call flows** with real-time TTS/STT pipelines on **Asterisk** (e.g. an AI taxi-booking phone agent)
-- Passionate about **clean architecture** and **great UX**
-- Always exploring new technologies
+Building **automated voice call flows** with real-time TTS/STT pipelines on **Asterisk** (e.g. an AI taxi-booking phone agent)
 
 ---
 
 ### Philosophy
 
-> They say 90% of software coding will be gone, so we won't need software engineers anymore. Meanwhile, we're hiring more software engineers than ever. The reason? A software engineer's job is to solve problems, and to dream up problems worth solving. To innovate.
->
-> I never hired someone and said, "Guess what, you're a software engineer. Here's a keyboard, show me how many words per second you can type." Typing isn't the job. Coding isn't the job. **Solving problems is the job.**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://orestislef.gr/git/cards/philosophy.php?theme=dark">
+  <img src="https://orestislef.gr/git/cards/philosophy.php?theme=light" alt="They say 90% of software coding will be gone, so we won't need software engineers anymore. Meanwhile, we're hiring more software engineers than ever. The reason? A software engineer's job is to solve problems, and to dream up problems worth solving. To innovate. I never hired someone and said, 'Guess what, you're a software engineer. Here's a keyboard, show me how many words per second you can type.' Typing isn't the job. Coding isn't the job. Solving problems is the job.">
+</picture>
 
 ---
 
 ### Tech Stack
 
-**Languages**
-
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-**Frameworks & Tools**
-
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Spring](https://img.shields.io/badge/Spring-6DB33F?style=flat-square&logo=spring&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Asterisk](https://img.shields.io/badge/Asterisk-F60018?style=flat-square&logo=asterisk&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://orestislef.gr/git/cards/stack.php?theme=dark">
+  <img src="https://orestislef.gr/git/cards/stack.php?theme=light" alt="Languages: Dart, Swift, Kotlin, Java, PHP, Python, JavaScript, TypeScript. Frameworks and tools: Flutter, Android, Spring, Firebase, Docker, MySQL, PostgreSQL, Asterisk.">
+</picture>
 
 ---
 
@@ -91,10 +72,10 @@
 
 ### GitHub Activity
 
-![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Forestislef&query=%24.public_repos&label=Public%20Repos&style=flat-square&logo=github&color=blue)
-![Stars](https://img.shields.io/github/stars/orestislef?affiliations=OWNER&style=flat-square&label=Total%20Stars&color=yellow)
-![Commits](https://img.shields.io/badge/Total_Commits-1000+-green?style=flat-square&logo=git)
-![Languages](https://img.shields.io/badge/Languages-Dart_|_Swift_|_Kotlin_|_Java_|_PHP-purple?style=flat-square)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://orestislef.gr/git/cards/activity.php?theme=dark">
+  <img src="https://orestislef.gr/git/cards/activity.php?theme=light" alt="Contribution graph for the last year.">
+</picture>
 
 ---
 
@@ -103,7 +84,3 @@
 [![Website](https://img.shields.io/badge/Website-orestislef.gr-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://orestislef.gr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-orestislef-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/orestislef/)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:orestis_94@hotmail.com)
-
----
-
-*Building software that makes a difference*
