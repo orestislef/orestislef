@@ -65,7 +65,7 @@ val orestislef = Developer(
 | **TV Remote** | Apple Watch and iPhone remote for Android TV. No server, no account, no dependencies | [Code](https://github.com/orestislef/TVRemote) |
 | **iOS Fake GPS** | GPS location simulator for a non-jailbroken iPhone, driven from a native macOS app. Teleport, route playback, speed, loop and jitter | [Code](https://github.com/orestislef/ios-fake-gps) |
 | **Custock** | CRM and inventory management for shops, with roles and permissions, barcode scanning and push | [Live](https://orestislef.github.io/custock/demo/) · [Code](https://github.com/orestislef/custock) |
-| **Mesira** | Order food from local shops and track your delivery live. Flutter app for customers, shops and couriers | [Live](https://orestislef.gr/mesira/) |
+| **Mesira** | Order food from local shops and track your delivery live. Flutter app for customers, shops and couriers | [Live](https://orestislef.gr/mesira/) · [Source code for sale](mailto:orestis_94@hotmail.com?subject=Mesira%20source%20code) |
 | **Slate** | Real time collaborative whiteboard with rooms and live cursors, on a WebSocket server written directly on PHP sockets | [Code](https://github.com/orestislef/slate) |
 
 [**View all projects →**](https://orestislef.gr)
