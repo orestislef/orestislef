@@ -14,7 +14,7 @@
 val orestislef = Developer(
     location = "Thessaloniki, Greece",
     focus = listOf("Mobile Development", "AI Solutions", "Backend Systems", "Voice AI & Telephony"),
-    languages = listOf("Dart", "Kotlin", "Java", "PHP", "Python")
+    languages = listOf("Dart", "Swift", "Kotlin", "Java", "PHP", "Python")
 )
 ```
 
@@ -37,6 +37,7 @@ val orestislef = Developer(
 **Languages**
 
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
@@ -61,13 +62,11 @@ val orestislef = Developer(
 
 | Project | Description | Links |
 |---------|-------------|-------|
-| **WireGuard Tunnel** | WireGuard VPN tunnels for Flutter apps on Android and iOS | [pub.dev](https://pub.dev/packages/flutter_wireguard_tunnel) · [Code](https://github.com/orestislef/flutter_wireguard_tunnel) |
-| **Laiki Markets** | Find Greek street markets near you | [Live](https://orestislef.gr/laiki/site) |
-| **Claude AI Builder** | Build websites by chatting with AI | [Code](https://github.com/orestislef/claude-ai) |
-| **Slot Simulator** | Mathematical slot machine with 95% RTP | [Live](https://orestislef.gr/slot/) · [Code](https://github.com/orestislef/slot) |
-| **Minesweeper** | Classic game with modern design | [Live](https://orestislef.gr/minesweeper/) · [Code](https://github.com/orestislef/minesweeper) |
-| **IRIS QR Generator** | QR codes for IRIS payments | [Live](https://orestislef.gr/iris/) · [Code](https://github.com/orestislef/iris) |
-| **System Monitor** | Real-time server metrics | [Live](https://orestislef.gr/sysmonitor/) · [Code](https://github.com/orestislef/sysmonitor) |
+| **TV Remote** | Apple Watch and iPhone remote for Android TV. No server, no account, no dependencies | [Code](https://github.com/orestislef/TVRemote) |
+| **iOS Fake GPS** | GPS location simulator for a non-jailbroken iPhone, driven from a native macOS app. Teleport, route playback, speed, loop and jitter | [Code](https://github.com/orestislef/ios-fake-gps) |
+| **Custock** | CRM and inventory management for shops, with roles and permissions, barcode scanning and push | [Live](https://orestislef.github.io/custock/demo/) · [Code](https://github.com/orestislef/custock) |
+| **Poso Kanei** | Greek grocery price comparison by true price per kilo, with a basket optimizer and price history | [Live](https://orestislef.gr/posokanei/) · [Code](https://github.com/orestislef/poso-kanei) |
+| **Slate** | Real time collaborative whiteboard with rooms and live cursors, on a WebSocket server written directly on PHP sockets | [Code](https://github.com/orestislef/slate) |
 
 [**View all projects →**](https://orestislef.gr)
 
@@ -93,7 +92,7 @@ val orestislef = Developer(
 
 ![Repos](https://img.shields.io/badge/Public_Repos-60+-blue?style=flat-square&logo=github)
 ![Commits](https://img.shields.io/badge/Total_Commits-1000+-green?style=flat-square&logo=git)
-![Languages](https://img.shields.io/badge/Languages-Dart_|_Kotlin_|_Java_|_PHP-purple?style=flat-square)
+![Languages](https://img.shields.io/badge/Languages-Dart_|_Swift_|_Kotlin_|_Java_|_PHP-purple?style=flat-square)
 
 ---
 
