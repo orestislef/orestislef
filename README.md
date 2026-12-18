@@ -2,6 +2,8 @@
 
 **Software Developer from Greece** | Mobile & AI Solutions
 
+[![Typing](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=0175C2&width=520&height=32&lines=Flutter+and+Swift+apps;Voice+AI+on+Asterisk;Packages+on+pub.dev)](https://orestislef.gr)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-orestislef.gr-0071e3?style=flat-square&logo=safari&logoColor=white)](https://orestislef.gr)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/orestislef/)
 [![GitHub followers](https://img.shields.io/github/followers/orestislef?label=Follow&style=social)](https://github.com/orestislef)
@@ -60,13 +62,13 @@ val orestislef = Developer(
 
 ### Featured Projects
 
-| Project | Description | Links |
-|---------|-------------|-------|
-| **TV Remote** | Apple Watch and iPhone remote for Android TV. No server, no account, no dependencies | [Code](https://github.com/orestislef/TVRemote) |
-| **iOS Fake GPS** | GPS location simulator for a non-jailbroken iPhone, driven from a native macOS app. Teleport, route playback, speed, loop and jitter | [Code](https://github.com/orestislef/ios-fake-gps) |
-| **Custock** | CRM and inventory management for shops, with roles and permissions, barcode scanning and push | [Live](https://orestislef.github.io/custock/demo/) · [Code](https://github.com/orestislef/custock) |
-| **Mesira** | Order food from local shops and track your delivery live. Flutter app for customers, shops and couriers | [Live](https://orestislef.gr/mesira/) · [Source code for sale](mailto:orestis_94@hotmail.com?subject=Mesira%20source%20code) |
-| **Slate** | Real time collaborative whiteboard with rooms and live cursors, on a WebSocket server written directly on PHP sockets | [Code](https://github.com/orestislef/slate) |
+| Project | Description | Links | Updated |
+|---------|-------------|-------|---------|
+| **TV Remote** | Apple Watch and iPhone remote for Android TV. No server, no account, no dependencies | [Code](https://github.com/orestislef/TVRemote) | ![updated](https://img.shields.io/github/last-commit/orestislef/TVRemote?style=flat-square&label=&color=0175C2) |
+| **iOS Fake GPS** | GPS location simulator for a non-jailbroken iPhone, driven from a native macOS app. Teleport, route playback, speed, loop and jitter | [Code](https://github.com/orestislef/ios-fake-gps) | ![updated](https://img.shields.io/github/last-commit/orestislef/ios-fake-gps?style=flat-square&label=&color=0175C2) |
+| **Custock** | CRM and inventory management for shops, with roles and permissions, barcode scanning and push | [Live](https://orestislef.github.io/custock/demo/) · [Code](https://github.com/orestislef/custock) | ![updated](https://img.shields.io/github/last-commit/orestislef/custock?style=flat-square&label=&color=0175C2) |
+| **Mesira** | Order food from local shops and track your delivery live. Flutter app for customers, shops and couriers | [Live](https://orestislef.gr/mesira/) · [Source code for sale](mailto:orestis_94@hotmail.com?subject=Mesira%20source%20code) | |
+| **Slate** | Real time collaborative whiteboard with rooms and live cursors, on a WebSocket server written directly on PHP sockets | [Code](https://github.com/orestislef/slate) | ![updated](https://img.shields.io/github/last-commit/orestislef/slate?style=flat-square&label=&color=0175C2) |
 
 [**View all projects →**](https://orestislef.gr)
 
@@ -76,21 +78,22 @@ val orestislef = Developer(
 
 [![pub.dev publisher](https://img.shields.io/badge/pub.dev-orestislef.gr-0175C2?style=flat-square&logo=dart&logoColor=white)](https://pub.dev/publishers/orestislef.gr/packages)
 
-| Package | Description | Version |
-|---------|-------------|---------|
-| [**circle_reveal**](https://pub.dev/packages/circle_reveal) | Open a page, dialog, sheet or menu in a circle that grows out of the widget you tapped, and shrinks back into it on close | ![v](https://img.shields.io/pub/v/circle_reveal?style=flat-square&color=0175C2&label=) |
-| [**flutter_osrm_navigation**](https://pub.dev/packages/flutter_osrm_navigation) | Turn-by-turn navigation for flutter_map on any OSRM or Valhalla server, with rerouting, voice prompts and a banner | ![v](https://img.shields.io/pub/v/flutter_osrm_navigation?style=flat-square&color=0175C2&label=) |
-| [**flutter_wireguard_tunnel**](https://pub.dev/packages/flutter_wireguard_tunnel) | WireGuard tunnel for Flutter on Android and iOS, split or full tunnel, keys made and kept on the device | ![v](https://img.shields.io/pub/v/flutter_wireguard_tunnel?style=flat-square&color=0175C2&label=) |
-| [**sip_helper**](https://pub.dev/packages/sip_helper) | SIP/VoIP for Flutter: SIP over UDP, RTP, G.711, hold, transfer and DTMF, with native call audio on Android, iOS and Windows | ![v](https://img.shields.io/pub/v/sip_helper?style=flat-square&color=0175C2&label=) |
-| [**bring_app_to_foreground**](https://pub.dev/packages/bring_app_to_foreground) | Wake a Flutter app from background on Android for incoming VoIP/dispatch calls & alarms | ![v](https://img.shields.io/pub/v/bring_app_to_foreground?style=flat-square&color=0175C2&label=) |
-| [**iris_payment**](https://pub.dev/packages/iris_payment) | Greek IRIS payment QR generator with AFM (VAT/Tax ID) validation & styled QR codes | ![v](https://img.shields.io/pub/v/iris_payment?style=flat-square&color=0175C2&label=) |
-| [**flutter_map_tile_switcher**](https://pub.dev/packages/flutter_map_tile_switcher) | Switch map tile providers (OSM, Google, Satellite) with caching & auto dark mode | ![v](https://img.shields.io/pub/v/flutter_map_tile_switcher?style=flat-square&color=0175C2&label=) |
+| Package | Description | Version | Downloads | Points |
+|---------|-------------|---------|-----------|--------|
+| [**circle_reveal**](https://pub.dev/packages/circle_reveal) | Open a page, dialog, sheet or menu in a circle that grows out of the widget you tapped, and shrinks back into it on close | ![v](https://img.shields.io/pub/v/circle_reveal?style=flat-square&color=0175C2&label=) | ![dl](https://img.shields.io/pub/dm/circle_reveal?style=flat-square&color=0175C2&label=) | ![pts](https://img.shields.io/pub/points/circle_reveal?style=flat-square&color=0175C2&label=) |
+| [**flutter_osrm_navigation**](https://pub.dev/packages/flutter_osrm_navigation) | Turn-by-turn navigation for flutter_map on any OSRM or Valhalla server, with rerouting, voice prompts and a banner | ![v](https://img.shields.io/pub/v/flutter_osrm_navigation?style=flat-square&color=0175C2&label=) | ![dl](https://img.shields.io/pub/dm/flutter_osrm_navigation?style=flat-square&color=0175C2&label=) | ![pts](https://img.shields.io/pub/points/flutter_osrm_navigation?style=flat-square&color=0175C2&label=) |
+| [**flutter_wireguard_tunnel**](https://pub.dev/packages/flutter_wireguard_tunnel) | WireGuard tunnel for Flutter on Android and iOS, split or full tunnel, keys made and kept on the device | ![v](https://img.shields.io/pub/v/flutter_wireguard_tunnel?style=flat-square&color=0175C2&label=) | ![dl](https://img.shields.io/pub/dm/flutter_wireguard_tunnel?style=flat-square&color=0175C2&label=) | ![pts](https://img.shields.io/pub/points/flutter_wireguard_tunnel?style=flat-square&color=0175C2&label=) |
+| [**sip_helper**](https://pub.dev/packages/sip_helper) | SIP/VoIP for Flutter: SIP over UDP, RTP, G.711, hold, transfer and DTMF, with native call audio on Android, iOS and Windows | ![v](https://img.shields.io/pub/v/sip_helper?style=flat-square&color=0175C2&label=) | ![dl](https://img.shields.io/pub/dm/sip_helper?style=flat-square&color=0175C2&label=) | ![pts](https://img.shields.io/pub/points/sip_helper?style=flat-square&color=0175C2&label=) |
+| [**bring_app_to_foreground**](https://pub.dev/packages/bring_app_to_foreground) | Wake a Flutter app from background on Android for incoming VoIP/dispatch calls & alarms | ![v](https://img.shields.io/pub/v/bring_app_to_foreground?style=flat-square&color=0175C2&label=) | ![dl](https://img.shields.io/pub/dm/bring_app_to_foreground?style=flat-square&color=0175C2&label=) | ![pts](https://img.shields.io/pub/points/bring_app_to_foreground?style=flat-square&color=0175C2&label=) |
+| [**iris_payment**](https://pub.dev/packages/iris_payment) | Greek IRIS payment QR generator with AFM (VAT/Tax ID) validation & styled QR codes | ![v](https://img.shields.io/pub/v/iris_payment?style=flat-square&color=0175C2&label=) | ![dl](https://img.shields.io/pub/dm/iris_payment?style=flat-square&color=0175C2&label=) | ![pts](https://img.shields.io/pub/points/iris_payment?style=flat-square&color=0175C2&label=) |
+| [**flutter_map_tile_switcher**](https://pub.dev/packages/flutter_map_tile_switcher) | Switch map tile providers (OSM, Google, Satellite) with caching & auto dark mode | ![v](https://img.shields.io/pub/v/flutter_map_tile_switcher?style=flat-square&color=0175C2&label=) | ![dl](https://img.shields.io/pub/dm/flutter_map_tile_switcher?style=flat-square&color=0175C2&label=) | ![pts](https://img.shields.io/pub/points/flutter_map_tile_switcher?style=flat-square&color=0175C2&label=) |
 
 ---
 
 ### GitHub Activity
 
-![Repos](https://img.shields.io/badge/Public_Repos-60+-blue?style=flat-square&logo=github)
+![Repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Forestislef&query=%24.public_repos&label=Public%20Repos&style=flat-square&logo=github&color=blue)
+![Stars](https://img.shields.io/github/stars/orestislef?affiliations=OWNER&style=flat-square&label=Total%20Stars&color=yellow)
 ![Commits](https://img.shields.io/badge/Total_Commits-1000+-green?style=flat-square&logo=git)
 ![Languages](https://img.shields.io/badge/Languages-Dart_|_Swift_|_Kotlin_|_Java_|_PHP-purple?style=flat-square)
 
