@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://orestislef.gr/git/cards/hero.php?theme=dark">
-  <img src="https://orestislef.gr/git/cards/hero.php?theme=light" alt="Hey, I'm Orestis Lef. Software Developer from Greece, Fullstack and AI Solutions.">
+  <img src="https://orestislef.gr/git/cards/hero.php?theme=light" alt="Hey, I'm Orestis Lef. Full-stack software developer from Greece. Mobile, backend, servers, AI.">
 </picture>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-orestislef.gr-0071e3?style=flat-square&logo=safari&logoColor=white)](https://orestislef.gr)
